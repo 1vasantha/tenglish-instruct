@@ -1,0 +1,7 @@
+{
+  "title": "Tenglish-Instruct: Telugu-English Code-Mixed Instructions",
+  "id": "lebakuvasantha1/tenglish-instruct",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "subtitle": "Instruction-tuning data for Telugu written in Roman script mixed with English",
+  "keywords": ["nlp", "telugu", "code-mixed", "instruction-tuning", "india", "llm"]
+}

@@ -1,0 +1,10 @@
+id,task,instruction,input,output,answer,source,reviewed
+e9429dbd84,translate,"Translate this English sentence into natural Tenglish (Telugu written in English letters, mixed with English words).",I don't understand this question.,Naaku ee question ardham kaaledu.,,human-written-seed,True
+e05fcd4e46,qa,Answer this question in simple Tenglish.,Monsoon ante enti?,"Monsoon ante seasonal gaalulu. Samudram nunchi bhoomi vaipu gaalulu vachi, ekkuva varsham istayi. India lo June nunchi September varaku south-west monsoon untundi, vyavasayaniki chala mukhyam.",,human-written-seed,True
+87b37c9e00,rewrite,Rewrite this English sentence as a casual Tenglish message to a friend.,I apologize for the delay in my response.,"Reply ivvadam lo late ayyindi, sorry ra.",,human-written-seed,True
+9b87e6efb8,summarize,Summarize this Tenglish paragraph in 1-2 short Tenglish sentences.,"Maa college lo vachche nela 10th nunchi annual fest jaruguthundi. Dance, music, and coding competitions untayi. Registration kosam students ee Friday lopu peru ivvali. Winners ki cash prizes kooda istaru.","College annual fest vachche nela 10th nunchi start avutundi, competitions untayi. Ee Friday lopu register cheskovali, winners ki cash prizes untayi.",,human-written-seed,True
+a0d078ccb3,classify,"Classify the sentiment of this message as positive, negative or neutral. Reply only with JSON like {""sentiment"": ""...""}.","Delivery 10 rojulu pattindi, packing kooda baledu.","{""sentiment"": ""negative""}",negative,human-written-seed,True
+3ccdf51bc1,reasoning,Solve this everyday problem step by step in Tenglish. End with a last line in the form 'Final answer: <value>'.,Train 3:15 ki. Nenu 2:30 ki station ki vachanu. Entha time wait cheyali?,"Step 1: 2:30 nunchi 3:00 varaku 30 nimishalu.
+Step 2: 3:00 nunchi 3:15 varaku inka 15 nimishalu.
+Step 3: Total = 30 + 15 = 45 nimishalu.
+Final answer: 45 minutes",45,human-written-seed,True

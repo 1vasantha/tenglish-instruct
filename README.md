@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tenglish-Instruct 🇮🇳
 **Instruction data + a QLoRA fine-tune for Telugu–English code-mixed text ("Tenglish")**: Telugu written in English letters, mixed with English, the way people actually type on WhatsApp.
 Built for the HackCulture **Adaptive Intelligence Challenge**.
@@ -45,3 +46,6 @@ Small dataset (v0.1); Tenglish spelling is not standardised; test set is only 12
 
 ## License
 Data: CC BY 4.0. Code: MIT. Base model: Qwen2.5-1.5B-Instruct (Apache 2.0).
+=======
+# tenglish-instruct
+>>>>>>> ff1c9319eb82df14f6d925a870c99d63543f7487
